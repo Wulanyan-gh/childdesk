@@ -1,0 +1,15 @@
+# 运行期数据
+data/
+dist/
+Sunshine/
+*.exe
+*.zip
+*.log
+# 开发参考（第三方源码/调研，不入库）
+reference/
+docs/测试数据/
+# 编辑器/构建缓存
+.vs/
+bin/
+obj/
+*.user
